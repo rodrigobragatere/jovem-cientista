@@ -1,0 +1,282 @@
+/* Programa Futuro Cientista — estilos específicos */
+
+.pfc-hero-badge {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+/* Card hero — símbolo UFSCar (órbita + esfera) + título do PFC */
+.pfc-ufscar-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(7.5rem, 22vw, 10rem);
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 0.65rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(232, 246, 239, 0.95) 100%
+  );
+  border: 2px solid rgba(0, 107, 63, 0.28);
+  box-shadow:
+    0 6px 18px rgba(0, 55, 35, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.pfc-ufscar-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 7.25rem;
+  max-height: 7.25rem;
+  object-fit: contain;
+  object-position: center;
+  /* Órbita cinza-clara: escurece levemente para contraste no fundo claro */
+  filter: contrast(1.25) saturate(1.2) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.12));
+}
+
+.thesis-lede__inner--pfc .pfc-lede-content {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .pfc-ufscar-logo-wrap {
+    margin-top: 0.15rem;
+  }
+}
+
+.pfc-cert-list .list-group-item {
+  background: transparent;
+  border-color: rgba(0, 107, 63, 0.1);
+}
+
+.pfc-municipality-chip {
+  font-size: 0.82rem;
+  border: 1px solid rgba(0, 107, 63, 0.18);
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--section-green-heading-text);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.pfc-municipality-chip.is-active {
+  background: var(--ppgdl-green-top);
+  border-color: var(--ppgdl-green-top);
+  color: #fff;
+}
+
+.pfc-municipality-chip:hover:not(.is-active) {
+  background: rgba(232, 246, 239, 0.98);
+  border-color: rgba(0, 107, 63, 0.35);
+}
+
+.pfc-action-card {
+  height: 100%;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pfc-action-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 55, 35, 0.12) !important;
+}
+
+.pfc-action-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  background: rgba(0, 107, 63, 0.12);
+  color: var(--ppgdl-green-top);
+}
+
+.pfc-locations-table thead th {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.pfc-locations-table tbody td {
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+
+.pfc-locations-table .city-cell {
+  font-weight: 600;
+  color: var(--section-green-heading-text);
+  white-space: nowrap;
+}
+
+.pfc-search-wrap .form-control:focus {
+  border-color: rgba(0, 107, 63, 0.45);
+  box-shadow: 0 0 0 0.2rem rgba(0, 107, 63, 0.12);
+}
+
+.pfc-timeline-item {
+  border-left: 3px solid var(--ppgdl-green-top);
+  padding-left: 1rem;
+  margin-bottom: 1rem;
+}
+
+.pfc-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Painéis de gráficos — altura e respiro visual */
+.pfc-chart-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(238, 247, 241, 0.45) 100%);
+  border: 1px solid rgba(0, 107, 63, 0.1);
+  border-radius: 0.65rem;
+  padding: 1rem 1rem 0.75rem;
+}
+
+.pfc-chart-panel--donut {
+  min-height: 320px;
+}
+
+.chart-wrap--publications {
+  min-height: 300px;
+  height: clamp(300px, 42vw, 380px);
+}
+
+.chart-wrap--municipalities {
+  min-height: 240px;
+  height: 100%;
+  max-height: 320px;
+}
+
+.pfc-chart-kpis .pfc-kpi-chip {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(0, 107, 63, 0.12);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.65rem;
+  text-align: center;
+  height: 100%;
+}
+
+.pfc-chart-kpis .pfc-kpi-chip__value {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ppgdl-green-top);
+  line-height: 1.2;
+}
+
+.pfc-chart-kpis .pfc-kpi-chip__label {
+  display: block;
+  font-size: 0.68rem;
+  color: #5a6b62;
+  line-height: 1.35;
+  margin-top: 0.15rem;
+}
+
+.pfc-donut-summary {
+  color: var(--section-green-heading-text);
+  line-height: 1.5;
+}
+
+.pfc-donut-summary strong {
+  font-size: 1.1rem;
+  color: var(--ppgdl-green-top);
+}
+
+.pfc-municipality-panel {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 107, 63, 0.1);
+  border-radius: 0.65rem;
+  padding: 1rem 1.15rem;
+  max-height: 360px;
+}
+
+.pfc-municipality-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  gap: 0.5rem 0.75rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: 300px;
+  padding-right: 0.35rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 107, 63, 0.35) transparent;
+}
+
+.pfc-municipality-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pfc-municipality-grid::-webkit-scrollbar-thumb {
+  background: rgba(0, 107, 63, 0.3);
+  border-radius: 3px;
+}
+
+.pfc-municipality-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.45rem 0.55rem;
+  border-radius: 0.45rem;
+  border: 1px solid rgba(0, 107, 63, 0.1);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.pfc-municipality-item.is-active {
+  border-color: rgba(0, 107, 63, 0.28);
+  background: linear-gradient(135deg, rgba(232, 246, 239, 0.98) 0%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+.pfc-municipality-item__name {
+  font-weight: 600;
+  color: var(--section-green-heading-text);
+  font-size: 0.8rem;
+  line-height: 1.25;
+}
+
+.pfc-municipality-item .badge {
+  align-self: flex-start;
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+@media (min-width: 992px) {
+  .pfc-municipality-panel {
+    max-height: none;
+  }
+
+  .pfc-municipality-grid {
+    max-height: 320px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .chart-wrap--publications {
+    min-height: 280px;
+    height: 300px;
+  }
+
+  .pfc-chart-panel--donut {
+    min-height: 280px;
+  }
+
+  .chart-wrap--municipalities {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .pfc-municipality-panel {
+    max-height: none;
+  }
+
+  .pfc-municipality-grid {
+    max-height: 280px;
+    grid-template-columns: 1fr;
+  }
+}
+
+.pfc-results-count {
+  font-size: 0.85rem;
+}

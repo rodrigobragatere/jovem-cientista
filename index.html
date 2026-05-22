@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultados — Programa Futuro Cientista (PFC)</title>
+  <meta name="description" content="Painel de resultados do Programa Futuro Cientista (UFSCar): impacto social, parcerias municipais, publicações e unidades de implantação.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link href="css/pfc.css" rel="stylesheet">
+</head>
+<body class="page-shell">
+  <header class="site-header-banner mb-4" role="banner">
+    <div class="site-header-banner__shell">
+      <div class="site-header-banner__frame">
+        <img
+          src="img/brand/cabecalho.png"
+          alt="Cabeçalho institucional — Programa em Desenvolvimento Local"
+          class="site-header-banner__img"
+          width="1243"
+          height="151"
+          decoding="async"
+          fetchpriority="high">
+      </div>
+    </div>
+  </header>
+
+  <section class="thesis-lede mb-4" aria-labelledby="pfc-lede-title">
+    <div class="container">
+      <div class="thesis-lede__inner thesis-lede__inner--pfc rounded-3 px-4 py-4 px-lg-5">
+        <div class="pfc-lede-layout d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 gap-md-4">
+          <figure class="pfc-ufscar-logo-wrap mb-0">
+            <img
+              src="img/brand/ufscar-logo.png?v=3"
+              alt="Símbolo da Universidade Federal de São Carlos (UFSCar)"
+              class="pfc-ufscar-logo"
+              width="160"
+              height="160"
+              decoding="async"
+              loading="eager">
+          </figure>
+          <div class="pfc-lede-content text-center text-md-start flex-grow-1">
+            <p class="pfc-hero-badge text-uppercase text-muted mb-2 mb-md-3">Tecnologia Social · UFSCar</p>
+            <h1 id="pfc-lede-title" class="thesis-lede__title text-uppercase mb-2 mb-md-3">Programa Futuro Cientista</h1>
+            <p class="thesis-lede__subtitle mb-0">Resultados e indicadores do PFC® — formação científica e socioemocional de estudantes em situação de vulnerabilidade, da escola pública até a universidade. Dados pesquisados a partir do cadastro em tecnologias sociais (<cite>userlist.pdf</cite>).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container pb-5">
+    <div id="pfcStatsRow" class="row g-3 mb-4" aria-label="Indicadores principais"></div>
+
+    <div class="row g-3 align-items-start mb-4">
+      <div class="col-lg-5">
+        <section class="card border-0 shadow-sm h-100">
+          <div class="section-heading card-header border-0 rounded-top-3 py-3">
+            <h2 class="h5 mb-0 fw-semibold"><i class="bi bi-journal-text me-2"></i>Resumo do programa</h2>
+          </div>
+          <div class="card-body py-3">
+            <p class="small text-muted mb-3">O <strong>Programa Futuro Cientista (PFC®)</strong>, da Universidade Federal de São Carlos, é uma Tecnologia Social certificada pela Fundação Banco do Brasil que promove inclusão socioprodutiva, educação inclusiva e desenvolvimento sustentável, oferecendo um plano de vida ao estudante “adotado” desde o 5º ano do ensino fundamental até o ensino superior.</p>
+            <p class="small text-muted mb-3">É o único programa na América Latina com formação científica e socioemocional contínua por <strong>sete anos</strong>, articulando escolas públicas, casas de acolhimento e metodologias como Escolas Científicas e Prodhase.</p>
+            <div class="conclusion-box rounded-3 p-3 d-flex gap-3 align-items-start">
+              <i class="bi bi-lightbulb-fill fs-4 text-primary flex-shrink-0"></i>
+              <p class="small mb-0"><strong>Objetivo geral:</strong> acolher jovens promissores em vulnerabilidade socioeconômica e acompanhá-los pedagogicamente até o ingresso no ensino superior, com investigação científica, valores e relações humanas.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-lg-7">
+        <section class="card border-0 shadow-sm h-100">
+          <div class="section-heading card-header border-0 rounded-top-3 py-3">
+            <h2 class="h5 mb-0 fw-semibold"><i class="bi bi-patch-check me-2"></i>Certificações e reconhecimentos</h2>
+          </div>
+          <div class="card-body py-3">
+            <ul id="pfcCertList" class="list-group list-group-flush pfc-cert-list mb-0"></ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="mb-4" aria-labelledby="pfc-actions-title">
+      <h2 id="pfc-actions-title" class="h5 fw-semibold text-secondary mb-3"><i class="bi bi-diagram-3 me-2"></i>Ações estratégicas de formação</h2>
+      <div id="pfcActionsRow" class="row g-3"></div>
+    </section>
+
+    <div class="row g-3 mb-4 pfc-charts-row">
+      <div class="col-12">
+        <section class="card border-0 shadow-sm pfc-chart-card">
+          <div class="section-heading card-header border-0 rounded-top-3 py-3">
+            <h2 class="h5 mb-0 fw-semibold"><i class="bi bi-bar-chart-line me-2"></i>Publicações e reconhecimentos</h2>
+          </div>
+          <div class="card-body py-3">
+            <p class="text-muted small mb-3">Produtos documentados pelo programa: livros dos clubes de ciências, divulgação científica, imprensa regional, prêmios e certificações.</p>
+            <div id="pfcPublicationKpis" class="row g-2 mb-3 pfc-chart-kpis" aria-hidden="true"></div>
+            <div class="chart-wrap chart-wrap--publications pfc-chart-panel">
+              <canvas id="chartPublications" aria-label="Gráfico de publicações e reconhecimentos do PFC"></canvas>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12">
+        <section class="card border-0 shadow-sm pfc-chart-card">
+          <div class="section-heading card-header border-0 rounded-top-3 py-3">
+            <h2 class="h5 mb-0 fw-semibold"><i class="bi bi-pie-chart me-2"></i>Parcerias municipais</h2>
+          </div>
+          <div class="card-body py-3">
+            <p class="text-muted small mb-3">Desde 2013, parcerias em <strong>18 municípios</strong> do estado de São Paulo; atualmente o projeto atua em <strong>11 municípios</strong>, com mais de mil estudantes.</p>
+            <div class="row g-3 align-items-stretch">
+              <div class="col-lg-5 col-xl-4">
+                <div class="pfc-chart-panel pfc-chart-panel--donut h-100 d-flex flex-column">
+                  <div class="chart-wrap chart-wrap--municipalities flex-grow-1">
+                    <canvas id="chartMunicipalities" aria-label="Gráfico de parcerias ativas e encerradas"></canvas>
+                  </div>
+                  <div id="pfcMunicipalitySummary" class="pfc-donut-summary text-center small mt-2"></div>
+                </div>
+              </div>
+              <div class="col-lg-7 col-xl-8">
+                <div class="pfc-municipality-panel h-100 d-flex flex-column">
+                  <p class="small fw-semibold text-secondary mb-2 mb-md-3">Municípios e período de parceria</p>
+                  <div id="pfcMunicipalityList" class="pfc-municipality-grid small flex-grow-1" aria-label="Lista de municípios e períodos"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="card border-0 shadow-sm mb-4">
+      <div class="section-heading card-header border-0 rounded-top-3 py-3">
+        <h2 class="h5 mb-0 fw-semibold"><i class="bi bi-heart-pulse me-2"></i>Resultados alcançados</h2>
+      </div>
+      <div class="card-body py-3">
+        <p class="small text-muted mb-3">O projeto contribui de forma estruturada para a redução de desigualdades, atuando com estudantes em vulnerabilidade socioeconômica e oferecendo preparação para universidades públicas, iniciação científica e habilidades socioemocionais. O monitoramento combina indicadores quantitativos (frequência, desempenho, permanência) e qualitativos (motivação, projeto de vida, interesse pela universidade), incluindo a Operação Resgate com depoimentos de ex-alunos embaixadores.</p>
+        <ul class="list-group list-group-flush benefit-list">
+          <li class="list-group-item border-0 px-0 d-flex gap-3">
+            <i class="bi bi-person-check text-primary fs-5 flex-shrink-0"></i>
+            <span>Seleção de participantes em vulnerabilidade, acompanhamento psicossocial e participação de ex-alunos como modelos de superação.</span>
+          </li>
+          <li class="list-group-item border-0 px-0 d-flex gap-3">
+            <i class="bi bi-graph-up-arrow text-primary fs-5 flex-shrink-0"></i>
+            <span>Engajamento até o último ano como preditor de ingresso universitário; impacto duradouro além do acompanhamento direto.</span>
+          </li>
+          <li class="list-group-item border-0 px-0 d-flex gap-3">
+            <i class="bi bi-book text-primary fs-5 flex-shrink-0"></i>
+            <span>Todos os resultados dos clubes de ciências publicados em livros; material completo ao estudante (Manual do Cientista, nucleadores e supervisores).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card border-0 shadow-sm mb-4" aria-labelledby="pfc-locations-title">
+      <div class="section-heading card-header border-0 rounded-top-3 py-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2">
+        <h2 id="pfc-locations-title" class="h5 mb-0 fw-semibold"><i class="bi bi-pin-map me-2"></i>Locais de implantação</h2>
+        <span id="pfcLocationCount" class="pfc-results-count text-muted"></span>
+      </div>
+      <div class="card-body py-3">
+        <p class="text-muted small mb-3">Escolas estaduais e municipais, casas lares e unidades conveniadas no interior paulista. Use a busca ou filtre por município.</p>
+        <div class="pfc-search-wrap mb-3">
+          <label for="pfcSearch" class="form-label small fw-semibold">Buscar unidade</label>
+          <div class="input-group">
+            <span class="input-group-text bg-white"><i class="bi bi-search" aria-hidden="true"></i></span>
+            <input type="search" class="form-control" id="pfcSearch" placeholder="CEP, endereço, nome da escola ou cidade…" autocomplete="off">
+          </div>
+        </div>
+        <div id="pfcCityFilters" class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Filtrar por município"></div>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle mb-0 pfc-locations-table">
+            <thead class="table-light">
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">CEP</th>
+                <th scope="col">Endereço / bairro</th>
+                <th scope="col">Unidade</th>
+                <th scope="col">Município</th>
+              </tr>
+            </thead>
+            <tbody id="pfcLocationsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="card border-0 shadow-sm summary-banner">
+      <div class="card-body d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center">
+        <div class="summary-icon flex-shrink-0"><i class="bi bi-rocket-takeoff"></i></div>
+        <div>
+          <h2 class="h5 mb-2 fw-semibold">Síntese</h2>
+          <p class="mb-0 small">O PFC articula diagnóstico participativo, formação científica no contraturno, eventos nacionais (EPFC e ENFC), cursinho pré-vestibular e acompanhamento até pós-graduação. Os dados desta página refletem o cadastro oficial da tecnologia social e podem ser atualizados conforme novas edições do programa e relatórios de impacto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-footer-notes rounded-3 border mt-5 mb-0" aria-label="Fontes e notas">
+      <div class="row g-4 g-lg-5 align-items-stretch">
+        <div class="col-md-6">
+          <h3 class="dashboard-footer-notes__title text-uppercase small fw-bold mb-3">Fonte</h3>
+          <ul class="dashboard-footer-notes__list small mb-0">
+            <li><code>userlist.pdf</code> — Banco de Tecnologias Sociais (Fundação Banco do Brasil).</li>
+            <li>Universidade Federal de São Carlos — Programa Futuro Cientista.</li>
+            <li>Identidade visual institucional: cabeçalho e rodapé em <code>img/brand/</code>, estilos em <code>css/styles.css</code>.</li>
+            <li>Chart.js — <a href="https://www.chartjs.org/" class="link-secondary" target="_blank" rel="noopener noreferrer">chartjs.org</a>.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3 class="dashboard-footer-notes__title text-uppercase small fw-bold mb-3">Notas</h3>
+          <ol class="dashboard-footer-notes__list small mb-0 ps-3">
+            <li class="mb-2">Endereços extraídos automaticamente do PDF; conferir CEP e nomes oficiais das unidades antes de uso institucional.</li>
+            <li class="mb-2">Indicadores numéricos (estudantes, verbas, municípios ativos) seguem o texto do cadastro na data da pesquisa.</li>
+            <li>Dados estruturados em <code>js/pfc-data.js</code> para facilitar atualização sem alterar o HTML.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ppgdl-site-footer text-white" role="contentinfo">
+    <div class="container py-4 py-lg-5">
+      <div class="ppgdl-site-footer__inner d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 gap-md-4">
+        <a href="https://rodrigobragatere.com" class="ppgdl-footer-logo-link flex-shrink-0" target="_blank" rel="noopener noreferrer" aria-label="Site Rodrigo Braga">
+          <img src="img/brand/logoNovoPng.png" width="72" class="ppgdl-footer-logo" alt="Logotipo Rodrigo Braga">
+        </a>
+        <div class="ppgdl-site-footer__text text-center text-md-start">
+          <p class="ppgdl-footer-copy text-uppercase mb-2 mb-md-3">© 2026 Rodrigo Braga · Todos os direitos reservados.</p>
+          <a href="https://rodrigobragatere.com" class="ppgdl-footer-url d-inline-block text-uppercase text-decoration-none fw-bold" target="_blank" rel="noopener noreferrer">rodrigobragatere.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+  <script src="js/pfc-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
